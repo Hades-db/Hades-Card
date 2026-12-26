@@ -86,26 +86,37 @@
             <section class="panel about" id="about">
                 <h1>Hades</h1>
                 <p class="lead" data-t="lead">Делаю приложения, сайты и ботов в Telegram для людей и магазинов Кыргызстана.</p>
-                <p data-t="about">Я предприниматель и вайбкодер с опытом в программировании. Большую часть кода пишет ИИ, а я решаю, что строить, и замечаю, где что-то не так.</p>
-                <p data-t="support">За плечами несколько лет в техподдержке: от стажёра до главного специалиста.</p>
+                <p class="phone" data-t="aboutShort">Предприниматель и вайбкодер с опытом в программировании.</p>
+                <p class="phone"><a class="btn" href="https://t.me/God_Hades_db" data-t="write">Написать в Telegram</a></p>
+                <p class="full" data-t="about">Я предприниматель и вайбкодер с опытом в программировании. Большую часть кода пишет ИИ, а я решаю, что строить, и замечаю, где что-то не так.</p>
+                <p class="full" data-t="support">За плечами несколько лет в техподдержке: от стажёра до главного специалиста.</p>
             </section>
 
-            <section class="panel ide" id="projects" aria-label="Проекты / Projects">
-                <div class="files" role="group" aria-label="Файлы / Files">
-                    <button type="button" data-file="zakup" aria-pressed="true"><i class="js">JS</i>zakup.js</button>
-                    <button type="button" data-file="zsklad" aria-pressed="false"><i class="js">JS</i>zsklad.js</button>
-                    <button type="button" data-file="onoy" aria-pressed="false"><i class="dart">D</i>onoy.dart</button>
-                    <button type="button" data-file="bereke" aria-pressed="false"><i class="py">Py</i>bereke.py</button>
+            <section class="work" id="projects" aria-label="Проекты / Projects">
+                <div class="panel ide">
+                    <div class="files" role="group" aria-label="Файлы / Files">
+                        <button type="button" data-file="zakup" aria-pressed="true"><i class="js">JS</i>zakup.js</button>
+                        <button type="button" data-file="zsklad" aria-pressed="false"><i class="js">JS</i>zsklad.js</button>
+                        <button type="button" data-file="onoy" aria-pressed="false"><i class="dart">D</i>onoy.dart</button>
+                        <button type="button" data-file="bereke" aria-pressed="false"><i class="py">Py</i>bereke.py</button>
+                    </div>
+                    <ol class="code" aria-live="polite"><li>// Zakup.KG, ZSklad, OnoY, Bereke</li></ol>
+                    <div class="preview" data-brand="zakup">
+                        <h2>Zakup.KG</h2>
+                        <img src="assets/zakup.svg" alt="">
+                        <p><a class="run" href="https://zakup-kg.github.io/Zakup.KG/">Посмотреть макеты</a> <a class="repo" href="https://github.com/Zakup-KG/Zakup.KG">GitHub</a></p>
+                    </div>
                 </div>
-                <ol class="code" aria-live="polite"><li>// Zakup.KG, ZSklad, OnoY, Bereke</li></ol>
-                <div class="preview" data-brand="zakup">
-                    <h2>Zakup.KG</h2>
-                    <img src="assets/zakup.svg" alt="">
-                    <p><a class="run" href="https://zakup-kg.github.io/Zakup.KG/">Посмотреть макеты</a> <a class="repo" href="https://github.com/Zakup-KG/Zakup.KG">GitHub</a></p>
+                <!-- Телефон: вместо IDE четыре плитки -->
+                <div class="brief">
+                    <a data-brand="zakup" href="https://zakup-kg.github.io/Zakup.KG/"><b>Zakup.KG</b><span data-t="zakupShort">Магазины заказывают у поставщиков</span><u data-t="mockups">Макеты</u><img src="assets/zakup.svg" alt="" loading="lazy"></a>
+                    <a data-brand="zsklad" href="https://zakup-kg.github.io/ZSklad/demo/"><b>ZSklad</b><span data-t="zskladShort">Склад и касса для магазинов</span><u data-t="demo">Демо</u><img src="assets/zsklad-ru.svg" data-en-src="assets/zsklad-en.svg" alt="" loading="lazy"></a>
+                    <a data-brand="onoy" href="https://github.com/Hades-db/OnoY"><b>OnoY</b><span data-t="onoyShort">Свет, газ, вода и налоги в телефоне</span><u>GitHub</u><img src="assets/onoy.svg" alt="" loading="lazy"></a>
+                    <a data-brand="bereke" href="https://github.com/Hades-db/Bereke"><b>Bereke</b><span data-t="berekeShort">Смартфоны в рассрочку без бумаг</span><u>GitHub</u><img src="assets/bereke-ru.svg" data-en-src="assets/bereke-en.svg" alt="" loading="lazy"></a>
                 </div>
             </section>
 
-            <section class="panel automation" id="automation">
+            <section class="panel automation full" id="automation">
                 <h2 data-t="automation">Автоматизация</h2>
                 <p data-t="automationText">Рутину можно отдать программе. Например, заявка из чата сама разбирается, попадает в таблицу, и клиент сразу получает ответ.</p>
                 <div class="flow">
@@ -120,7 +131,7 @@
                 </div>
             </section>
 
-            <section class="panel terminal" aria-label="Терминал / Terminal">
+            <section class="panel terminal full" aria-label="Терминал / Terminal">
                 <div class="screen" role="log" tabindex="0" aria-label="Вывод терминала / Terminal output">
                     <p class="cmd">ls bots</p>
                     <p><a href="https://github.com/Hades-db/Server-Warden">Server-Warden</a> <a href="https://github.com/Hades-db/Downloader-Bot">Downloader-Bot</a> <a href="https://github.com/Hades-db/Teacher-Bot">Teacher-Bot</a> <a href="https://github.com/Hades-db/Admin-Bot">Admin-Bot</a> <a href="https://github.com/Hades-db/IP-Conversion">IP-Conversion</a></p>
@@ -178,7 +189,7 @@
             </section>
         </main>
 
-        <footer><a href="https://github.com/Hades-db/Hades-Card" data-t="source">Код этого сайта на GitHub</a></footer>
+        <footer class="full"><a href="https://github.com/Hades-db/Hades-Card" data-t="source">Код этого сайта на GitHub</a></footer>
     </div>
 
     <script src="space.js"></script>

@@ -8,6 +8,14 @@ const en = {
     contacts: 'Contacts',
     lead: 'I build apps, websites and Telegram bots for people and shops in Kyrgyzstan.',
     about: 'I’m an entrepreneur and a vibe coder with a programming background. AI writes most of the code, I decide what to build and spot what’s wrong.',
+    aboutShort: 'An entrepreneur and a vibe coder with a programming background.',
+    write: 'Message me on Telegram',
+    zakupShort: 'Shops order from suppliers',
+    zskladShort: 'Stock and checkout for shops',
+    onoyShort: 'Bills, taxes and cards on your phone',
+    berekeShort: 'Smartphones in installments',
+    mockups: 'Mockups',
+    demo: 'Demo',
     support: 'I also have several years in tech support behind me, from trainee to lead specialist.',
     automationText: 'Routine work can be handed to a program. For example, a request from a chat gets sorted, lands in a spreadsheet, and the customer gets a reply right away.',
     node1: 'Request',
@@ -302,7 +310,9 @@ cats.forEach(cat => cat.addEventListener('click', () => smile(cat)));
 // ---------- Язык ----------
 const ru = { title: document.title };
 const nodes = $$('[data-t]');
+const pictures = $$('[data-en-src]');
 nodes.forEach(node => { ru[node.dataset.t] = node.textContent; });
+pictures.forEach(img => { img.dataset.ruSrc = img.getAttribute('src'); });
 
 function setLang(next) {
     lang = next;
@@ -310,6 +320,10 @@ function setLang(next) {
     document.documentElement.lang = lang;
     document.title = text.title;
     nodes.forEach(node => { node.textContent = text[node.dataset.t]; });
+    pictures.forEach(img => {
+        const src = lang === 'en' ? img.dataset.enSrc : img.dataset.ruSrc;
+        if (img.getAttribute('src') !== src) img.src = src;
+    });
     $$('[data-lang]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.lang === lang)));
     openFile(file);
     restart();
