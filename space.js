@@ -44,8 +44,8 @@ function initSpace() {
 
     planets = [
         {
-            x: width * (width > 860 ? 0.55 : 0.88),
-            y: height * (width > 860 ? 0.16 : 0.12),
+            x: width * (width > 860 ? 0.45 : 0.12),
+            y: height * (width > 860 ? 0.08 : 0.06),
             radius: 24,
             baseColor: '#8a5237',
             stripeColor: '#5c3521',
