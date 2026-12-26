@@ -3,13 +3,154 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hades-Card</title>
+    <title>Hades: приложения, сайты и боты из Кыргызстана</title>
+    <meta name="description" content="Делаю приложения, сайты и Telegram-ботов для людей и магазинов Кыргызстана: Zakup.KG, ZSklad, OnoY, Bereke.">
+    <meta name="theme-color" content="#020208">
+    <link rel="canonical" href="https://hades-db.github.io/Hades-Card/">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://hades-db.github.io/Hades-Card/">
+    <meta property="og:title" content="Hades">
+    <meta property="og:description" content="Приложения, сайты и Telegram-боты для людей и магазинов Кыргызстана">
+    <meta property="og:image" content="https://hades-db.github.io/Hades-Card/assets/og.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="preload" href="assets/fonts/unbounded-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <canvas id="space-canvas"></canvas>
+    <canvas id="space-canvas" aria-hidden="true"></canvas>
+
+    <!-- Коты: одни и те же фигуры в шапке и в плитке связи -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <defs>
+            <radialGradient id="eye-glow"><stop offset=".2" stop-color="#dfeaff" stop-opacity=".6"/><stop offset="1" stop-color="#a9c4ee" stop-opacity="0"/></radialGradient>
+            <path id="cat-head" d="M-43-4C-45-24-43-48-37-64C-28-58-19-46-14-36C-5-39 5-39 14-36C19-46 28-58 37-64C43-48 45-24 43-4C47 18 28 40 0 40C-28 40-47 18-43-4Z"/>
+            <path id="cat-ears" d="M-37-22C-38-34-37-44-34-51C-29-46-25-40-21-34ZM37-22C38-34 37-44 34-51C29-46 25-40 21-34Z"/>
+            <g id="cat-eyes"><circle cx="-17" cy="2" r="24" fill="url(#eye-glow)"/><circle cx="17" cy="2" r="24" fill="url(#eye-glow)"/><ellipse cx="-17" cy="2" rx="8.5" ry="7.5" fill="#fff" transform="rotate(12 -17 2)"/><ellipse cx="17" cy="2" rx="8.5" ry="7.5" fill="#fff" transform="rotate(-12 17 2)"/></g>
+            <path id="cat-smile" d="M-26 4Q-17-7-8 4M8 4Q17-7 26 4" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round"/>
+        </defs>
+    </svg>
+
+    <div class="page">
+        <header class="top">
+            <div class="lang" role="group" aria-label="Язык / Language">
+                <button type="button" data-lang="ru" aria-pressed="true">Рус</button>
+                <button type="button" data-lang="en" aria-pressed="false">Eng</button>
+            </div>
+        </header>
+
+        <main>
+            <section class="hero">
+                <div class="hero-text">
+                    <h1>Hades</h1>
+                    <p class="lead" data-t="lead">Делаю приложения, сайты и ботов в Telegram для людей и магазинов Кыргызстана.</p>
+                    <p class="about" data-t="about">Я предприниматель и вайбкодер с опытом в программировании. Большую часть кода пишет ИИ, а я решаю, что строить, и замечаю, где что-то не так.</p>
+                    <p class="actions">
+                        <a class="btn" href="https://t.me/God_Hades_db" data-t="write">Написать в Telegram</a>
+                        <a class="btn ghost" href="https://github.com/Hades-db">GitHub</a>
+                    </p>
+                </div>
+                <h2 data-t="commercial">Коммерческие проекты</h2>
+
+                <svg class="hero-art" viewBox="745 0 480 310" aria-hidden="true">
+                    <defs>
+                        <radialGradient id="halo"><stop offset=".45" stop-color="#4a72b4" stop-opacity=".45"/><stop offset="1" stop-color="#2b446c" stop-opacity="0"/></radialGradient>
+                        <radialGradient id="blue" cx=".34" cy=".26" r=".85"><stop offset="0" stop-color="#a9c4ee"/><stop offset=".45" stop-color="#5b80bd"/><stop offset="1" stop-color="#223a61"/></radialGradient>
+                        <linearGradient id="ring"><stop offset="0" stop-color="#8fa6d2"/><stop offset=".2" stop-color="#d3e0fa"/><stop offset=".8" stop-color="#d3e0fa"/><stop offset="1" stop-color="#8fa6d2"/></linearGradient>
+                        <clipPath id="planet-clip"><circle cx="985" cy="145" r="132"/></clipPath>
+                        <clipPath id="front"><path d="M700 187L1270 95V400H700Z"/></clipPath>
+                        <clipPath id="ground"><path d="M700-100H1270V301H700Z"/></clipPath>
+                    </defs>
+                    <g clip-path="url(#ground)">
+                    <circle cx="985" cy="145" r="235" fill="url(#halo)"/>
+                    <ellipse cx="985" cy="145" rx="226" ry="41" transform="rotate(-10 985 145)" fill="none" stroke="#8fa6d2" stroke-width="12"/>
+                    <circle cx="985" cy="145" r="132" fill="url(#blue)"/>
+                    <g clip-path="url(#planet-clip)" fill="none" stroke="#1d2e4a" stroke-opacity=".22"><path stroke-width="16" d="M830 85Q985 105 1140 47"/><path stroke-width="9" d="M830 123Q985 149 1140 89"/><path stroke-width="22" d="M830 209Q985 239 1140 177"/></g>
+                    <g clip-path="url(#front)"><ellipse cx="985" cy="145" rx="226" ry="41" transform="rotate(-10 985 145)" fill="none" stroke="url(#ring)" stroke-width="12"/></g>
+                    </g>
+
+                    <g class="cat" transform="translate(1056 176)">
+                        <g clip-path="url(#ground)" transform="translate(-1056 -176)"><g transform="translate(1056 176)">
+                            <path class="tail" d="M40 116C78 118 100 100 94 74C92 62 80 62 80 72C82 88 66 96 40 92Z" fill="#2a1a14"/>
+                            <path d="M-24 28C-34 50-50 78-50 134H52C54 84 34 52 24 28Z" fill="#2a1a14"/>
+                            <path d="M-10 104C-9 92-11 82-16 70M20 106C19 94 20 84 24 72" fill="none" stroke="#5c3a2b" stroke-width="2.5" stroke-linecap="round"/>
+                        </g></g>
+                        <g class="head"><use href="#cat-head" fill="#2a1a14"/><use href="#cat-ears" fill="#4e3024"/><g class="look"><use class="eyes" href="#cat-eyes"/><use class="smile" href="#cat-smile"/><path d="M-4 17h8l-4 5z" fill="#6b4636"/></g></g>
+                        <path d="M-26 118a16 11 0 0 1 32 0a16 8 0 0 1-32 0zM4 119a16 11 0 0 1 32 0a16 8 0 0 1-32 0z" fill="#2a1a14"/><path d="M-14 123v-5M-6 123v-5M16 124v-5M24 124v-5" stroke="#6b4636" stroke-width="2" stroke-linecap="round"/>
+                    </g>
+                    <g class="cat" transform="translate(908 214)">
+                        <g clip-path="url(#ground)" transform="translate(-908 -214)"><path transform="translate(908 214)" d="M-68 100C-72 46-44 22 0 22C48 22 80 42 86 100Z" fill="#05060c"/></g>
+                        <g class="head"><use href="#cat-head" fill="#05060c"/><use href="#cat-ears" fill="#1a2136"/><g class="look"><use class="eyes" href="#cat-eyes"/><use class="smile" href="#cat-smile"/><path d="M-4 17h8l-4 5z" fill="#28304a"/></g></g>
+                        <path d="M-60 84a17 13 0 0 1 34 0a17 9 0 0 1-34 0zM22 84a17 13 0 0 1 34 0a17 9 0 0 1-34 0z" fill="#05060c"/><path d="M-48 90v-6M-38 90v-6M34 90v-6M44 90v-6" stroke="#38425f" stroke-width="2" stroke-linecap="round"/>
+                    </g>
+                </svg>
+            </section>
+
+            <div class="grid">
+                <article class="tile zakup">
+                    <h3>Zakup<span>.KG</span></h3>
+                    <p data-t="zakup">Магазины заказывают товар у поставщиков: каталог, заказы, доставка, отсрочка. Придумал его я, делаем вдвоём с другом.</p>
+                    <p class="links"><a class="main" href="https://zakup-kg.github.io/Zakup.KG/" data-t="zakupLink">Посмотреть макеты</a> <a href="https://github.com/Zakup-KG/Zakup.KG">GitHub</a></p>
+                    <img src="assets/zakup.svg" alt="" width="628" height="204">
+                </article>
+
+                <article class="tile zsklad">
+                    <h3>ZSklad</h3>
+                    <p data-t="zsklad">Склад и касса для магазинов. Связаны с Zakup.KG.</p>
+                    <p class="links"><a class="main" href="https://zakup-kg.github.io/ZSklad/demo/" data-t="zskladLink">Открыть демо</a> <a href="https://github.com/Zakup-KG/ZSklad">GitHub</a></p>
+                    <img src="assets/zsklad-ru.svg" data-en-src="assets/zsklad-en.svg" alt="" width="556" height="272">
+                </article>
+
+                <article class="tile onoy">
+                    <h3>OnoY</h3>
+                    <p data-t="onoy">Свет, газ, вода, налоги и карты в одном приложении для Android. Данные остаются на телефоне.</p>
+                    <p class="links"><a class="main" href="https://github.com/Hades-db/OnoY">GitHub</a></p>
+                    <img src="assets/onoy.svg" alt="" width="500" height="290">
+                </article>
+
+                <article class="tile bereke">
+                    <div>
+                        <h3>Bereke</h3>
+                        <p data-t="bereke">Смартфоны в рассрочку без бумаг: каталог, проверка документов, решение и график платежей. Пока это рабочий макет.</p>
+                        <p class="links"><a class="main" href="https://github.com/Hades-db/Bereke">GitHub</a></p>
+                    </div>
+                    <img src="assets/bereke-ru.svg" data-en-src="assets/bereke-en.svg" alt="" width="436" height="386">
+                </article>
+            </div>
+
+            <h2 data-t="personal">Свои проекты</h2>
+            <div class="grid">
+                <ul class="tile bots">
+                    <li><a href="https://github.com/Hades-db/Server-Warden"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.500h.01M7 16.500h.01M11 7.500h6M11 16.500h6"/></svg><b>Server-Warden</b><span data-t="warden">Следит за Docker и открытыми портами, предупреждает в Telegram</span></a></li>
+                    <li><a href="https://github.com/Hades-db/Downloader-Bot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg><b>Downloader-Bot</b><span data-t="downloader">По ссылке присылает видео, музыку или фото прямо в чат</span></a></li>
+                    <li><a href="https://github.com/Hades-db/Teacher-Bot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4 2 9l10 5 10-5zM6 11.500V17c3.500 2.600 8.500 2.600 12 0v-5.500M22 9v6"/></svg><b>Teacher-Bot</b><span data-t="teacher">Учит программированию и разбирает ваш код с помощью ИИ</span></a></li>
+                    <li><a href="https://github.com/Hades-db/Admin-Bot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.500 7.800 8 9 4.500-1.200 8-4 8-9V6zM8.500 12l2.500 2.500 4.500-5"/></svg><b>Admin-Bot</b><span data-t="admin">Модерирует группы: приветствие, антиспам, предупреждения</span></a></li>
+                    <li><a href="https://github.com/Hades-db/IP-Conversion"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2.500"/><circle cx="5" cy="19" r="2.500"/><circle cx="19" cy="19" r="2.500"/><path d="M12 7.500V12M5 16.500V12h14v4.500"/></svg><b>IP-Conversion</b><span data-t="ip">Считает подсети и готовит команды для Cisco Packet Tracer</span></a></li>
+                </ul>
+
+                <section class="tile stack">
+                    <h3 data-t="stack">На чём делаю</h3>
+                    <p>Python, Dart, JavaScript, Flutter, FastAPI, aiogram, SQLAlchemy, PocketBase, Docker</p>
+                    <h3 data-t="learning">Сейчас учу</h3>
+                    <p data-t="learningText">UX-исследования, дизайн-системы, продуктовую аналитику и интервью с клиентами</p>
+                </section>
+
+                <section class="tile contact">
+                    <h3 data-t="contact">Есть идея или вопрос?</h3>
+                    <p data-t="contactText">Проще всего написать в Telegram.</p>
+                    <a class="btn" href="https://t.me/God_Hades_db">@God_Hades_db</a>
+                    <svg class="peek" viewBox="-62 -70 124 104" aria-hidden="true"><g class="cat"><g class="head"><use href="#cat-head" fill="#05060c"/><use href="#cat-ears" fill="#1a2136"/><g class="look"><use class="eyes" href="#cat-eyes"/><use class="smile" href="#cat-smile"/><path d="M-4 17h8l-4 5z" fill="#28304a"/></g></g></g></svg>
+                </section>
+            </div>
+        </main>
+
+        <footer><a href="https://github.com/Hades-db/Hades-Card" data-t="source">Код этого сайта на GitHub</a></footer>
+    </div>
 
     <script src="space.js"></script>
+    <script src="main.js"></script>
 </body>
 </html>
