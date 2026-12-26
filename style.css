@@ -70,7 +70,7 @@ a { color: inherit; }
 .hero-text { max-width: 560px; }
 h1 { font: 700 clamp(60px, 10vw, 116px)/1 Unbounded, sans-serif; letter-spacing: -.03em; margin-left: -.04em; }
 .lead { font-size: clamp(21px, 2.3vw, 26px); line-height: 1.35; margin-top: 24px; text-wrap: balance; }
-.about { color: var(--muted); margin-top: 16px; max-width: 520px; text-wrap: pretty; }
+.about { color: var(--muted); margin-top: 14px; max-width: 520px; text-wrap: pretty; }
 .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
 .btn {
     display: inline-flex;
@@ -88,7 +88,7 @@ h1 { font: 700 clamp(60px, 10vw, 116px)/1 Unbounded, sans-serif; letter-spacing:
 .btn.ghost { background: rgba(169, 196, 238, .14); color: var(--text); }
 .btn.ghost:hover { background: rgba(169, 196, 238, .26); }
 h2 { font: 700 clamp(20px, 2.2vw, 26px)/1.25 Unbounded, sans-serif; letter-spacing: -.01em; }
-.hero h2 { margin-top: 72px; }
+.hero h2 { position: relative; z-index: 3; margin-top: 72px; }
 main > h2 { margin: 64px 0 24px; }
 
 /* Коты сидят на краю первой плитки */

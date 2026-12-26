@@ -3,6 +3,7 @@ const en = {
     title: 'Hades: apps, websites and bots from Kyrgyzstan',
     lead: 'I build apps, websites and Telegram bots for people and shops in Kyrgyzstan.',
     about: 'I’m an entrepreneur and a vibe coder with a programming background. AI writes most of the code, I decide what to build and spot what’s wrong.',
+    support: 'I also have several years in tech support behind me, from trainee to lead specialist.',
     write: 'Message me on Telegram',
     commercial: 'Commercial projects',
     zakup: 'Shops order goods from suppliers: catalog, orders, delivery, deferred payment. It started as my idea, and I’m building it with a friend.',
@@ -20,8 +21,8 @@ const en = {
     stack: 'What I build with',
     learning: 'Learning now',
     learningText: 'UX research, design systems, product analytics and customer interviews',
-    contact: 'Got an idea or a question?',
-    contactText: 'Telegram is the easiest way to reach me.',
+    contact: 'Need a bot, a website or an app?',
+    contactText: 'I take orders from businesses. Tell me on Telegram what you need.',
     source: 'This site’s code on GitHub'
 };
 
