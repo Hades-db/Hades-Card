@@ -136,6 +136,7 @@ h1 { font: 700 clamp(52px, 5.4vw, 70px)/1 Unbounded, sans-serif; letter-spacing:
 .ide { display: flex; flex-direction: column; padding: 0; background: #0b1120; border: 1px solid #24365c; }
 .files { display: grid; grid-template-columns: 1fr 1fr; background: #111a30; border-bottom: 1px solid #24365c; }
 .files button { display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px; font: 500 14px/1 var(--mono); color: var(--muted); text-align: left; }
+.files button:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .files button:hover { color: #fff; }
 .files button[aria-pressed="true"] { background: #0b1120; color: #fff; box-shadow: inset 0 2px #7fb0ff; }
 .files button:focus-visible { outline-offset: -3px; }
@@ -143,7 +144,7 @@ h1 { font: 700 clamp(52px, 5.4vw, 70px)/1 Unbounded, sans-serif; letter-spacing:
 .files .js { background: #f2cf4a; }
 .files .dart { background: #5cc4f0; }
 .files .py { background: #8ab4f8; }
-.code { list-style: none; counter-reset: line; padding: 14px 12px 14px 0; font: 500 13.5px/1.65 var(--mono); min-height: 248px; }
+.code { list-style: none; counter-reset: line; padding: 14px 12px 14px 0; font: 500 13.5px/1.65 var(--mono); min-height: 274px; }
 .code li { counter-increment: line; display: grid; grid-template-columns: 40px 1fr; white-space: pre-wrap; animation: line .25s both; animation-delay: calc(var(--i, 0) * 45ms); }
 .code li::before { content: counter(line); color: #5a6b91; text-align: right; padding-right: 14px; }
 @keyframes line { from { opacity: 0; transform: translateX(-6px); } }
@@ -168,6 +169,9 @@ h1 { font: 700 clamp(52px, 5.4vw, 70px)/1 Unbounded, sans-serif; letter-spacing:
 [data-brand="bereke"] { background: linear-gradient(135deg, #f7fcf9, #cdeedd); color: #10231b; }
 [data-brand="bereke"] img { object-position: center bottom; -webkit-mask-image: linear-gradient(#000 82%, transparent); mask-image: linear-gradient(#000 82%, transparent); }
 [data-brand="bereke"] .run { background: #12734d; color: #fff; }
+[data-brand="kontora"] { background: radial-gradient(70% 60% at 50% 65%, #ffdf80, transparent), #ffc928; color: #0b2a33; }
+[data-brand="kontora"] img { object-position: center bottom; }
+[data-brand="kontora"] .run { background: #cf3315; color: #fff; }
 
 /* Автоматизация: холст с точками и цепочка */
 .automation { grid-area: automation; display: flex; flex-direction: column; padding-bottom: 0; background: #0c1427; }
@@ -294,6 +298,13 @@ footer a { display: inline-flex; align-items: center; min-height: 44px; }
 
 @media (min-width: 701px) and (max-height: 500px) and (pointer: coarse) {
     .services ul { grid-template-columns: repeat(4, max-content); justify-content: space-between; }
+}
+
+/* Пятая плитка во всю ширину: текст слева, дом справа */
+@media (max-width: 700px) {
+    .brief [data-brand="kontora"] { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); grid-template-rows: auto auto 1fr; column-gap: 12px; min-height: 0; padding-bottom: 14px; }
+    .brief [data-brand="kontora"] > * { grid-column: 1; justify-self: start; }
+    .brief [data-brand="kontora"] img { grid-area: 1 / 2 / 4 / 3; align-self: center; margin: 0; height: auto; }
 }
 
 @media (max-width: 380px) {

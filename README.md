@@ -31,4 +31,4 @@
 
 ## Лицензия
 
-Код: [MPL-2.0](LICENSE). Шрифты Unbounded, Manrope и JetBrains Mono: SIL Open Font License, тексты лежат в `assets/fonts`. Названия и фирменный стиль Zakup.KG, ZSklad, OnoY и Bereke под лицензию этого репозитория не попадают.
+Код: [MPL-2.0](LICENSE). Шрифты Unbounded, Manrope и JetBrains Mono: SIL Open Font License, тексты лежат в `assets/fonts`. Названия и фирменный стиль Zakup.KG, ZSklad, OnoY, Bereke и Kontora под лицензию этого репозитория не попадают.

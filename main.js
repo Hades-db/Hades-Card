@@ -14,6 +14,7 @@ const en = {
     zskladShort: 'Stock and checkout for shops',
     onoyShort: 'Bills, taxes and cards on your phone',
     berekeShort: 'Smartphones in installments',
+    kontoraShort: 'AI employees for Windows',
     mockups: 'Mockups',
     demo: 'Demo',
     support: 'I also have several years in tech support behind me, from trainee to lead specialist.',
@@ -139,6 +140,31 @@ class Bereke(Project):
     def decide(self, client):
         check_id(client)
         return schedule(client)`
+    },
+    kontora: {
+        name: 'Kontora', img: { ru: 'assets/kontora.svg' },
+        run: { href: 'https://github.com/Hades-db/Kontora/releases/latest', ru: 'Скачать', en: 'Download' },
+        repo: 'https://github.com/Hades-db/Kontora',
+        ru: `// ИИ-сотрудники для Windows
+import { you } from './you';
+
+export const kontora = {
+  read: true,
+  change: you.say('Можно'),
+  staff: ['директор',
+    'юрист', 'маркетолог',
+    'завхоз', 'хакер'],
+};`,
+        en: `// AI employees for Windows
+import { you } from './you';
+
+export const kontora = {
+  read: true,
+  change: you.say('OK'),
+  staff: ['director',
+    'lawyer', 'marketer',
+    'caretaker', 'hacker'],
+};`
     }
 };
 
@@ -154,7 +180,7 @@ const words = {
     ru: {
         help: 'Команды: bots, projects, stack, learn, contact, cat, clear',
         whoami: 'hades, предприниматель и вайбкодер',
-        stack: 'Python, Dart, JavaScript, Flutter, FastAPI, aiogram, SQLAlchemy, PocketBase, Docker',
+        stack: 'Python, Dart, JavaScript, Flutter, Electron, FastAPI, aiogram, SQLAlchemy, PocketBase, Docker',
         learn: 'UX-исследования, дизайн-системы, продуктовая аналитика, интервью с клиентами',
         cat: 'Мяу. Коты на меню вас услышали.',
         sudo: 'Нет прав. Тут главные коты.',
@@ -164,7 +190,7 @@ const words = {
     en: {
         help: 'Commands: bots, projects, stack, learn, contact, cat, clear',
         whoami: 'hades, entrepreneur and vibe coder',
-        stack: 'Python, Dart, JavaScript, Flutter, FastAPI, aiogram, SQLAlchemy, PocketBase, Docker',
+        stack: 'Python, Dart, JavaScript, Flutter, Electron, FastAPI, aiogram, SQLAlchemy, PocketBase, Docker',
         learn: 'UX research, design systems, product analytics, customer interviews',
         cat: 'Meow. The cats on the menu heard you.',
         sudo: 'Permission denied. The cats are in charge here.',
